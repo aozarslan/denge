@@ -25,3 +25,7 @@ yarn-error.log*
 
 # vercel
 .vercel
+.env.production
+.venv/
+__pycache__/
+.claude/worktrees/
