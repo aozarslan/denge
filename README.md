@@ -1,5 +1,7 @@
 # Denge
 
+> **English:** Denge is an AI self-help coach built on Cognitive Behavioral Therapy (CBT) principles with a safety-first, layered architecture (risk classifier → CBT agent → output guardrail) and a mandatory crisis protocol. It is a wellness tool, not a medical device, and it never diagnoses.
+
 CBT (Bilişsel Davranışçı Terapi) ilkelerine dayalı **AI ruhsal iyi-oluş / öz-yardım koçu**.
 
 ## Ne olduğu / olmadığı
